@@ -1,0 +1,3 @@
+<img src="images/sandal1.jpg" alt="Black Heel">
+<img src="images/sandal2.jpg" alt="Pink Heel">
+<img src="images/sandal3.jpg" alt="Golden Heel">
